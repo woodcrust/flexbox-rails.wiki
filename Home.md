@@ -10,6 +10,19 @@ Here some example images of flexbox div and all names css styles:
 ***
 ![](http://inclouds.com.ua/flexbox/r-ce-sta.png)
 ***
+![](http://inclouds.com.ua/flexbox/r-ce-ce.png)
+***
+![](http://inclouds.com.ua/flexbox/r-ce-en.png)
+***
+![](http://inclouds.com.ua/flexbox/r-ce-str.png)
+***
+![](http://inclouds.com.ua/flexbox/r-ce-bs.png)
+***
+![](http://inclouds.com.ua/flexbox/r-ar-ce.png)
+***
+![](http://inclouds.com.ua/flexbox/r-btw-ce.png)
+***
+and other with this logic:
 ```css
 /*     F L E X   B O X    */
 
