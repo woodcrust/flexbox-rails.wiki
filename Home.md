@@ -1,3 +1,5 @@
+
+***
 Welcome to the flexbox-rails wiki!
 
 [here](http://html5.by/blog/flexbox/) you can see a visual example how works flexbox
@@ -5,9 +7,9 @@ Welcome to the flexbox-rails wiki!
 Gem includes next simple css classes for fast web-development.
 
 Here some example images of flexbox div and all names css styles:
-```
+***
 ![](http://inclouds.com.ua/flexbox/r-ce-sta.png)
-```
+***
 ```css
 /*     F L E X   B O X    */
 
