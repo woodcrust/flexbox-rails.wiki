@@ -8,19 +8,19 @@ Gem includes next simple css classes for fast web-development.
 
 Here some example images of flexbox div and all names css styles:
 ***
-![](http://inclouds.com.ua/flexbox/r-ce-sta.png)
+![](http://s56.radikal.ru/i154/1608/87/5ae8e7188a95.jpg)
 ***
-![](http://inclouds.com.ua/flexbox/r-ce-ce.png)
+![](http://s56.radikal.ru/i154/1608/75/2b5b719edfaa.jpg)
 ***
-![](http://inclouds.com.ua/flexbox/r-ce-en.png)
+![](http://s019.radikal.ru/i618/1608/fb/4a1e039bbf46.jpg)
 ***
-![](http://inclouds.com.ua/flexbox/r-ce-str.png)
+![](http://s016.radikal.ru/i337/1608/58/cc66a6d50f82.jpg)
 ***
-![](http://inclouds.com.ua/flexbox/r-ce-bs.png)
+![](http://s56.radikal.ru/i154/1608/3c/067c130ea9b8.jpg)
 ***
-![](http://inclouds.com.ua/flexbox/r-ar-ce.png)
+![](http://s017.radikal.ru/i412/1608/3a/ee237e3ff09c.png)
 ***
-![](http://inclouds.com.ua/flexbox/r-btw-ce.png)
+![](http://s61.radikal.ru/i174/1608/9b/3bde276a8b11.jpg)
 ***
 and other with this logic:
 ```css
